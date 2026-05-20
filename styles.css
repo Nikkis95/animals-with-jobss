@@ -1,0 +1,121 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px auto;
+    background-color: #e6e1dd;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.list-of-animals ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 0 40px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.animal-button {
+    background: none;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+    color: rgb(14, 10, 10);
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.animal-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.animal-info h2 {
+    font-size: 28px;
+    font-family: 'Courier New', Courier, monospace;
+    color: #000000;
+    margin: 0 0 10px 0;
+    font-weight: normal;
+    }
+
+    .animal-info img {
+        width: 400px;
+        height: 360px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 6px solid #ffffff;
+        border-width: 13px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        margin: 0 auto 20px auto;
+        
+    }
+    .animal-info h2 {
+        font-size: 33px;
+        font-family: 'Courier New', Courier, monospace;
+        color: #a7a29f;
+        margin: 0 0 10px 0;
+        font-weight: normal;
+        margin-left: 45px;
+       
+    }
+    .job-status {
+        font-size: 22px;
+        color: #050505;
+        margin: 5px 0;  
+       }
+
+    .animal-age-status {
+        font-size: 16px;
+        color: #0a0a0a;
+        margin: 5px 0;
+        font-weight: bold;
+        text-align: left;
+        align-items: center;
+        width: 400px;
+    }
+
+    .animal-age-status .age {
+        color: #a7a29f;
+        font-weight: normal;
+    }
+
+    .skills-container {
+        font-size: 16px;
+        color: #0a0a0a;
+        margin: 10px 0;
+        font-weight: bold;
+        text-align: left;
+        align-items: center;
+        width: 400px;
+    }
+
+    .skills-title {
+        color: #a7a29f;
+        font-weight: normal;
+        text-align: left;
+    }
+
+    .skills-container ul {
+        list-style-type: none;
+        padding: 0;
+        margin: 5px 0 0 0;
+        text-align: left; 
+    }
+
+
+    /*width: 30%;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;*/
